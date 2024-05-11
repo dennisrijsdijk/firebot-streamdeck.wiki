@@ -33,8 +33,3 @@ Returns the amount of items in the specified or attached queue or `$null` if it 
 Action: Update Timer
 
 Returns `$true` when the specified or attached timer is active, `$false` when it's paused or `$null` if it doesn't exist.
-
-References:
-- [$true](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Replace-Variables#true)
-- [$false](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Replace-Variables#false)
-- [$null](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Replace-Variables#null)
