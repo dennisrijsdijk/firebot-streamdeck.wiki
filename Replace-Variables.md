@@ -15,7 +15,7 @@ As of version 0.2.1.0, the following variables are available:
 
 ## Firebot Variables
 
-### These variables work identically between Firebot and the Stream Deck Plugin
+These variables work identically between Firebot and the Stream Deck Plugin
 
 - $math[expression]
   - Evaluate a math equation using [math.js](https://mathjs.org/docs/expressions/syntax.html)
