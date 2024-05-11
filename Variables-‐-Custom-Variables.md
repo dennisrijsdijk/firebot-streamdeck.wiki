@@ -27,6 +27,3 @@ Examples:
 - `$customVariable[name, obj.arr.2]` returns `$null`
 - `$customVariable[name, obj.arr.2, 7]` returns `7`
 - `$customVariable[name, obj.invalid]` returns `$null`
-
-References:
-- [$null](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Replace-Variables#null)
