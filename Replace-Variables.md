@@ -13,28 +13,49 @@ As of version 0.2.1.0, the following variables are available:
 - [$timerActive](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Data-Variables#timeractivetimername)
 - [$customVariable](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Custom-Variables)
 
-### $true
-Returns a boolean `true` value. Used as return type and in comparisons.
+## Firebot Variables
 
-### $false
-Returns a boolean `false` value. Used as return type and in comparisons.
+### These variables work identically between Firebot and the Stream Deck Plugin
 
-### $null
-Returns a literal `null` value. Used as a return type, in comparisons and as a parameter to other variables. Does not render text.
+- $math[expression]
+  - Evaluate a math equation using [math.js](https://mathjs.org/docs/expressions/syntax.html)
+<br />
 
-### $math[expression]
-Evaluates the expression using [mathjs expression syntax](https://mathjs.org/docs/expressions/syntax.html)
+- $true
+  - Returns a literal true value; Useful in comparisons such as in $if[]
+<br />
 
-# Expressionish Variables
-- $ALL
-- $AND
-- $ANY
-- $if
-- $NALL
-- $NAND
-- $NANY
-- $NOR
-- $NOT
-- $OR
+- $false
+  - Returns a literal false value; Useful in comparisons such as in $if[]
+<br />
 
-The usages for these variables are identical to those in Firebot.
+- $null
+  - Returns a literal null value; Useful in comparisons such as in $if[]
+<br />
+
+- $if[condition, when_true, when_false]
+  - Returns the parameter based on the condition's result.
+<br />
+
+- $ALL[condition, condition, ...]
+- $AND[condition, condition, ...]
+  - Returns $true if all of the conditions return true.
+<br />
+
+- $ANY[condition, condition, ...]
+- $OR[condition, condition, ...]
+  - Returns $true if any of the conditions return $true
+<br />
+
+- $NALL[condition, condition, ...]
+- $NAND[condition, condition, ...]
+  - Returns $true if any of the conditions return $false.
+<br />
+
+- $NANY[condition, condition, ...]
+- $NOR[condition, condition, ...]
+  - Returns $true if all conditions return $false
+<br />
+
+- $NOT[condition]
+  - Returns the opposite of the condition's result. eg. $true becomes $false
