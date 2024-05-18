@@ -20,7 +20,7 @@
 
 Currently, the plugin can be installed by side-loading. Once the plugin releases on Elgato Marketplace, there will be instructions to use the marketplace version.
 
-Download and run the .streamDeckPlugin from the release. The plugin will be installed within a few seconds. <!-- TODO: Add release URL -->
+Download and run the .streamDeckPlugin from [the release](https://github.com/dennisrijsdijk/firebot-streamdeck/releases/tag/v0.3.0.0). The plugin will be installed within a few seconds.
 
 ### Actions/Buttons
 
