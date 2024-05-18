@@ -4,7 +4,7 @@ The Firebot Stream Deck Plugin exposes a subset of replace variables from Firebo
 <br />
 Replace variables can currently only be used in action titles, not in values.
 
-As of version 0.2.1.0, the following variables are available:
+As of version 0.3.0.0, the following variables are available:
 
 ### Data Variables
 - [$counter](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Data-Variables#countercountername)
