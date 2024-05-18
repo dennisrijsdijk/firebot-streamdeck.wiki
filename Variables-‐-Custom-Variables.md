@@ -1,4 +1,6 @@
-Custom Variables allow storing data (as strings, numbers, booleans or JSON arrays/objects) within Firebot to be used in effects.
+Custom Variables allow storing data (as strings, numbers, booleans or JSON arrays/objects) within Firebot.
+
+`$customVariable` and [`$$customVariableName`](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Custom-Variables#shorthand) are used to read data from these Custom Variables.
 
 Optional arguments include a `?` and default to `$null`
 
@@ -27,3 +29,9 @@ Examples:
 - `$customVariable[name, obj.arr.2]` returns `$null`
 - `$customVariable[name, obj.arr.2, 7]` returns `7`
 - `$customVariable[name, obj.invalid]` returns `$null`
+
+### Shorthand
+
+The `$customVariable` Replace Variable has a shorter version (`$$customVariableName` and `$$customVariableName[property, path]`)
+
+The property path in the shorthand variable is comma separated rather than using dot notation.
