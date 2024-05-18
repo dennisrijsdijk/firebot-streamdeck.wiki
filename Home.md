@@ -1,4 +1,4 @@
-# Firebot for Elgato Stream Deck
+## Firebot for Elgato Stream Deck
 
 > [!IMPORTANT]
 > This project is not affiliated with or endorsed by crowbartools, creators of Firebot.
