@@ -12,7 +12,7 @@ As of version 0.2.1.0, the following variables are available:
 - [$queueActive](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Data-Variables#queueactivequeuename)
 - [$queueLength](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Data-Variables#queuelengthqueuename)
 - [$timerActive](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Data-Variables#timeractivetimername)
-- [$customVariable](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Custom-Variables)
+- [$customVariable](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Custom-Variables) (shorthand: $$customVariableName)
 
 ## Format Variables
 
@@ -25,12 +25,6 @@ These variables are used to format data in specific ways.
 ## Firebot Variables
 
 These variables work identically between Firebot and the Stream Deck Plugin
-
-- $customVariable[name, property.path?, defaultValue?]
-- $$name
-- $$name[property, path]
-  - Custom Variables are explained further on the [Custom Variables page](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Custom-Variables)
-<br />
 
 - $math[expression]
   - Evaluate a math equation using [math.js](https://mathjs.org/docs/expressions/syntax.html)
