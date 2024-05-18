@@ -15,6 +15,7 @@ As of version 0.2.1.0, the following variables are available:
 - [$customVariable](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Custom-Variables)
 
 ## Format Variables
+
 These variables are used to format data in specific ways.
 
 - $formatSeconds[seconds, alwaysShowHours = $false]
@@ -24,6 +25,11 @@ These variables are used to format data in specific ways.
 ## Firebot Variables
 
 These variables work identically between Firebot and the Stream Deck Plugin
+
+- $customVariable[name, propertyPath?, defaultValue?]
+- $$name
+- $$name[property, path]
+  - Custom Variables are explained further on the [Custom Variables page](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Custom-Variables)
 
 - $math[expression]
   - Evaluate a math equation using [math.js](https://mathjs.org/docs/expressions/syntax.html)
