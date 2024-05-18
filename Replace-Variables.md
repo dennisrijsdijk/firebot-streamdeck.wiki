@@ -30,6 +30,7 @@ These variables work identically between Firebot and the Stream Deck Plugin
 - $$name
 - $$name[property, path]
   - Custom Variables are explained further on the [Custom Variables page](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Variables-%E2%80%90-Custom-Variables)
+<br />
 
 - $math[expression]
   - Evaluate a math equation using [math.js](https://mathjs.org/docs/expressions/syntax.html)
