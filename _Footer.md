@@ -1,0 +1,1 @@
+Like the project? Consider supporting on [Ko-Fi](https://ko-fi.com/dennisgg) (Paypal only) or [Pally.gg](https://pally.gg/p/dennis) (Stripe and Paypal)
