@@ -20,7 +20,7 @@
 
 Currently, the plugin can be installed by side-loading. Once the plugin releases on Elgato Marketplace, there will be instructions to use the marketplace version.
 
-Download and run the .streamDeckPlugin from [the release](https://github.com/dennisrijsdijk/firebot-streamdeck/releases/tag/v0.3.1.0). The plugin will be installed within a few seconds.
+Download and run the .streamDeckPlugin from [the release](https://github.com/dennisrijsdijk/firebot-streamdeck/releases/tag/v0.4.0.0). A pop-up will appear in the Stream Deck application when installation is finished.
 
 ### Actions/Buttons
 
@@ -28,7 +28,7 @@ The Plugin provides several actions (also known as buttons) for interacting with
 
 ### Replace Variables
 
-The Plugin provides a subset of Firebot's replace variable system for use in action (button) titles. Learn more on the [Replace Variables page](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Replace-Variables)
+The Plugin provides a subset of Firebot's replace variable system for use in action titles. Learn more on the [Replace Variables page](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Replace-Variables)
 
 ### Instances
 
