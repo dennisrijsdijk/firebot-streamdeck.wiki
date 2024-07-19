@@ -61,7 +61,7 @@ Title:
 ```
 Minute
 Ticker
-$if[$queueActive, Active, Paused]
+$if[$timerActive, Active, Paused]
 ```
 
 ![Update Timer with active state](https://github.com/dennisrijsdijk/firebot-streamdeck/assets/70665154/b7b2246f-bdcb-4fae-bab3-deedc0ee6b4d)
