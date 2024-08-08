@@ -13,8 +13,7 @@
 - Download and install [Elgato Stream Deck](https://www.elgato.com/us/en/s/downloads)
 - One of:
   - A physical Stream Deck
-  - [Stream Deck Mobile iOS](https://www.elgato.com/us/en/s/stream-deck-mobile)
-  - [Stream Deck Mobile Android](https://www.elgato.com/us/en/s/stream-deck-mobile-android)
+  - [Stream Deck Mobile](https://www.elgato.com/us/en/s/stream-deck-mobile)
 
 ### Installation
 
