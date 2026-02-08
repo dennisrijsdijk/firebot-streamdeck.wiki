@@ -23,7 +23,15 @@ Download and run the .streamDeckPlugin from [the release](https://github.com/den
 
 ### Actions/Buttons
 
-The Plugin provides several actions (also known as buttons) for interacting with Firebot. Learn more on the [Actions Page](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki/Actions-(Buttons))
+Currently, the following actions (buttons) are available in the Stream Deck Plugin:
+- Run Command: Run a Firebot command, optionally with arguments
+- Update Counter: Set or Update (increment/decrement) a Firebot Counter
+- Clear Custom Role: Remove all viewers from a Firebot Custom Role
+- Set Custom Variable: Set or update a Firebot Custom Variable
+- Display Variables: A title-only action used for displaying [Replace Variables](https://github.com/dennisrijsdijk/firebot-streamdeck/wiki#replace-variables)
+- Run Preset Effect List: Run a Firebot Preset Effect List with arguments
+- Update Queue: Pause, Resume, Toggle, Clear or Trigger (Manual Queues only) a Firebot Effect Queue
+- Update Timer: Enable, Disable, Toggle or Clear a Firebot Timer
 
 ### Replace Variables
 
